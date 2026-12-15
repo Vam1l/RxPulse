@@ -1,13 +1,15 @@
 import json, pathlib, urllib.request, urllib.parse, re, datetime
 NAMES = ("azithromycin", "cephalexin", "ibuprofen", "acetaminophen", "doxycycline")
 ROOT = pathlib.Path("data/labels")
+ALIASES = {"azithromycin": {"azithromycin", "azithromycin dihydrate", "azithromycin monohydrate"}, "cephalexin": {"cephalexin", "cephalexin monohydrate"}, "doxycycline": {"doxycycline", "doxycycline hyclate", "doxycycline monohydrate"}}
 def valid(row, name):
     f = row.get("openfda", {})
-    return bool(re.fullmatch(r"[0-9a-fA-F-]{36}", row.get("set_id","")) and f.get("generic_name") and f.get("substance_name") and all(x.strip().lower()==name for x in f["generic_name"]+f["substance_name"]) and row.get("dosage_and_administration") and f.get("route"))
+    return bool(re.fullmatch(r"[0-9a-fA-F-]{36}", row.get("set_id","")) and f.get("generic_name") and f.get("substance_name") and all(x.strip().lower() in ALIASES.get(name, {name}) for x in f["generic_name"]+f["substance_name"]) and row.get("dosage_and_administration") and f.get("route"))
 def fetch(name):
     query = urllib.parse.urlencode({"search": 'openfda.generic_name:"'+name+'"', "limit": 100})
     with urllib.request.urlopen("https://api.fda.gov/drug/label.json?"+query, timeout=45) as response:
         rows=json.load(response)["results"]
+    print(name, "candidate metadata:", json.dumps([{"set_id":r.get("set_id"), "generic":r.get("openfda",{}).get("generic_name"), "substance":r.get("openfda",{}).get("substance_name"), "route":r.get("openfda",{}).get("route"), "has_dosing":bool(r.get("dosage_and_administration"))} for r in rows[:8]]), flush=True)
     rows=sorted((r for r in rows if valid(r,name)),key=lambda r:r.get("effective_time",""),reverse=True)
     if not rows: raise RuntimeError("No identity-verified labels: "+name)
     unique={}
