@@ -4,7 +4,7 @@
 
 [![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8)
 
-**Current source version:** v0.8 · Experimental pilot
+**Current source version:** v0.8.1 · Experimental pilot
 
 ## Overview
 
@@ -57,3 +57,7 @@ The current application is a static HTML/CSS/JavaScript web app. Open `index.htm
 
 Report reproducible bugs or content discrepancies through [GitHub Issues](https://github.com/Vam1l/RxPulse/issues). Include the medication, section, source and app version; never include patient identifiers.
 
+
+
+### v0.8.1
+External labeling is supplementary and cannot replace the local monograph. Automatic retrieval for non-amoxicillin catalog entries includes a retry control and a direct DailyMed link. The embedded amoxicillin pilot and calculator are unchanged. Live API availability and clinical validation remain unverified.
