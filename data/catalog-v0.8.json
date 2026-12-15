@@ -1,0 +1,86 @@
+{
+  "version": "0.8",
+  "catalog": {
+    "azithromycin": [
+      "zithromax"
+    ],
+    "amoxicillin/clavulanate": [
+      "augmentin"
+    ],
+    "epinephrine": [
+      "epipen"
+    ],
+    "budesonide/formoterol": [
+      "symbicort",
+      "breyna"
+    ],
+    "mupirocin": [
+      "bactroban"
+    ],
+    "nystatin": [],
+    "hydrocortisone": [],
+    "desonide": [],
+    "triamcinolone": [],
+    "betamethasone": [],
+    "clobetasol": [],
+    "clotrimazole": [],
+    "ketoconazole": [],
+    "terbinafine": [],
+    "nirmatrelvir/ritonavir": [
+      "paxlovid"
+    ],
+    "baloxavir marboxil": [
+      "xofluza"
+    ],
+    "ensitrelvir": [
+      "xocova"
+    ],
+    "cefpodoxime": [],
+    "clindamycin": [],
+    "cephalexin": [],
+    "cefdinir": [],
+    "ceftriaxone": [
+      "rocephin"
+    ],
+    "doxycycline": [],
+    "trimethoprim/sulfamethoxazole": [
+      "bactrim"
+    ],
+    "nitrofurantoin": [],
+    "ciprofloxacin": [],
+    "metronidazole": [],
+    "oseltamivir": [
+      "tamiflu"
+    ],
+    "valacyclovir": [],
+    "acyclovir": [],
+    "naloxone": [],
+    "glucagon": [],
+    "aspirin": [],
+    "nitroglycerin": [],
+    "dextrose": [],
+    "albuterol": [],
+    "ipratropium": [],
+    "fluticasone": [],
+    "montelukast": [],
+    "prednisone": [],
+    "prednisolone": [],
+    "dexamethasone": [],
+    "methylprednisolone": [],
+    "fluconazole": [],
+    "acetaminophen": [],
+    "ibuprofen": [],
+    "naproxen": [],
+    "ketorolac": [],
+    "cetirizine": [],
+    "loratadine": [],
+    "diphenhydramine": [],
+    "fexofenadine": [],
+    "ondansetron": [],
+    "famotidine": [],
+    "omeprazole": [],
+    "polyethylene glycol": []
+  },
+  "monographs": {},
+  "status": "Catalog only; clinical review pending"
+}
