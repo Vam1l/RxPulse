@@ -4,7 +4,7 @@
 
 [![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.6)
 
-**Current source version:** v0.8.3 · Experimental pilot
+**Current source version:** v0.8.6 · Compact reference pilot
 
 ## Overview
 
@@ -22,7 +22,7 @@ RxPulse is a public-source-code project designed to streamline medication lookup
 
 ## Access
 
-**[Open the web app](https://vam1l.github.io/RxPulse/)**
+**[Open the v0.8.6 test app](https://vam1l.github.io/RxPulse/index.html?v=0.8.6&refresh=7)**
 
 On iPhone, open the app in Safari and use Share → Add to Home Screen for convenient access. Full offline PWA support is not yet implemented.
 
