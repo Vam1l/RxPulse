@@ -2,9 +2,9 @@
 
 **Mobile-first drug reference and weight-based prescription calculator**
 
-[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.6)
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.7)
 
-**Current source version:** v0.8.6 · Compact reference pilot
+**Current source version:** v0.8.7 · Source fallback pilot
 
 ## Overview
 
@@ -22,7 +22,7 @@ RxPulse is a public-source-code project designed to streamline medication lookup
 
 ## Access
 
-**[Open the v0.8.6 test app](https://vam1l.github.io/RxPulse/index.html?v=0.8.6&refresh=7)**
+**[Open the v0.8.7 test app](https://vam1l.github.io/RxPulse/index.html?v=0.8.7&refresh=7)**
 
 On iPhone, open the app in Safari and use Share → Add to Home Screen for convenient access. Full offline PWA support is not yet implemented.
 
@@ -85,3 +85,7 @@ Azithromycin pilot uses concise, source-linked summaries for selected product st
 ### v0.8.6 compact reference pilot
 
 Match inspected azithromycin source sections by normalized exact text instead of label identifier. Unabstracted sections link to original labeling rather than displaying long text inline; populated boxed warnings remain verbatim. Curated content remains unchanged, including existing dosing content requiring separate clinical review. Browser verification pending.
+
+### v0.8.7 source fallback pilot
+
+Restore expandable verbatim FDA excerpts within sections lacking concise summaries. Boxed warnings remain prominent. No clinical dosing changes. Deployment and interactive testing pending.
