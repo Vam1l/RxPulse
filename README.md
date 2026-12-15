@@ -2,7 +2,7 @@
 
 **Mobile-first drug reference and weight-based prescription calculator**
 
-[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.5)
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.6)
 
 **Current source version:** v0.8.3 · Experimental pilot
 
@@ -81,3 +81,7 @@ Single expansion per monograph section, sentence-level visual spacing for FDA ex
 ### v0.8.5 clinical abstraction pilot
 
 Azithromycin pilot uses concise, source-linked summaries for selected product strengths, contraindications and interactions, restricted to inspected label identifiers and matching source text. Missing boxed-warning fields explicitly indicate absence is unverified; populated warnings remain verbatim. Other sections retain source excerpts. No dosing or calculator changes. Summaries are experimental and not independently clinically validated; browser testing pending.
+
+### v0.8.6 compact reference pilot
+
+Match inspected azithromycin source sections by normalized exact text instead of label identifier. Unabstracted sections link to original labeling rather than displaying long text inline; populated boxed warnings remain verbatim. Curated content remains unchanged, including existing dosing content requiring separate clinical review. Browser verification pending.
