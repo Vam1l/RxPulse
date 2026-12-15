@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "version": "0.9.0",
+  "monographs": {
+    "azithromycin": {
+      "status": "draft_not_clinically_validated",
+      "source": {
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a8010dc-700f-45d3-94ca-ebe4a51acc1b",
+        "set_id": "2a8010dc-700f-45d3-94ca-ebe4a51acc1b",
+        "revision": "20261207"
+      },
+      "sections": {
+        "Dosage forms & strengths": {
+          "section": "3",
+          "bullets": [
+            "PO tablets: 250, 500 mg (selected product)."
+          ]
+        },
+        "Boxed warnings": {
+          "section": "Highlights",
+          "bullets": [
+            "None reported in retrieved source; absence not independently verified."
+          ]
+        },
+        "Adult indications & dosing": {
+          "section": "2.1",
+          "bullets": [
+            "Mild CAP; GAS pharyngitis (second-line); uncomplicated skin infection: 500 mg PO day 1, then 250 mg daily days 2–5 (label regimen).",
+            "AECB: same 5-day regimen or 500 mg PO daily x 3 days.",
+            "Acute bacterial sinusitis: label regimen 500 mg PO daily x 3 days; verify current guidelines and resistance.",
+            "Selected label indications only; FDA approval does not establish preferred empiric therapy."
+          ]
+        },
+        "Pediatric indications & dosing": {
+          "section": "2.2",
+          "bullets": [
+            "AOM, age ≥6 mo: label lists 30 mg/kg once, 10 mg/kg daily x 3 days, or 10 mg/kg day 1 then 5 mg/kg daily days 2–5.",
+            "Mild CAP, age ≥6 mo: 10 mg/kg day 1 then 5 mg/kg daily days 2–5.",
+            "GAS pharyngitis, age ≥2 yr: FDA label 12 mg/kg daily x 5 days; differs from CDC regimen. Verify guideline, maximum doses and formulation before prescribing.",
+            "Selected label regimens only; maximum doses not yet abstracted. No calculator integration."
+          ]
+        },
+        "Renal & hepatic adjustments": {
+          "section": "12.3",
+          "bullets": [
+            "GFR <10 mL/min: exposure increased (AUC 35%); verify dosing individually.",
+            "Hepatic impairment: PK not established. Prior azithromycin-associated hepatic dysfunction is contraindicated."
+          ]
+        },
+        "Contraindications & precautions": {
+          "section": "4–5",
+          "bullets": [
+            "CI: azithromycin, erythromycin, macrolide/ketolide hypersensitivity.",
+            "CI: prior azithromycin-associated cholestatic jaundice/hepatic dysfunction.",
+            "Precautions: QT prolongation/TdP, serious skin/allergic reactions, hepatotoxicity, neonatal IHPS, C. difficile diarrhea, myasthenia gravis exacerbation; possible increased short-term CV mortality."
+          ]
+        },
+        "Drug interactions": {
+          "section": "7",
+          "bullets": [
+            "Warfarin: monitor PT/INR.",
+            "Nelfinavir: monitor hepatic and auditory adverse effects.",
+            "Digoxin, colchicine, phenytoin: potential interactions; monitor.",
+            "Other QT-prolonging drugs: assess additive risk (section 5.4)."
+          ]
+        },
+        "Adverse reactions": {
+          "section": "6",
+          "bullets": [
+            "Common: diarrhea (5–14%), nausea (3–18%), abdominal pain (3–7%), vomiting (2–7%).",
+            "Serious: see precautions."
+          ]
+        },
+        "Safety & monitoring": {
+          "section": "5",
+          "bullets": [
+            "Assess QT risk and concomitant drugs; consider potential CV mortality risk.",
+            "Stop for serious allergic reactions or hepatitis symptoms; evaluate significant diarrhea.",
+            "Neonates: assess vomiting or feeding irritability for IHPS."
+          ]
+        },
+        "Pregnancy & lactation": {
+          "section": "8.1–8.2",
+          "bullets": [
+            "Pregnancy: available observational data have not identified increased major adverse pregnancy outcomes; limitations remain.",
+            "Lactation: present in milk; monitor infant for diarrhea, vomiting, rash."
+          ]
+        },
+        "Pharmacology": {
+          "section": "12.1",
+          "bullets": [
+            "Macrolide antibacterial."
+          ]
+        }
+      }
+    }
+  }
+}
