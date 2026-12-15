@@ -2,9 +2,9 @@
 
 **Mobile-first drug reference and weight-based prescription calculator**
 
-[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.7.1)
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8)
 
-**Current source version:** v0.7.1 · Experimental pilot
+**Current source version:** v0.8 · Experimental pilot
 
 ## Overview
 
@@ -13,7 +13,7 @@ RxPulse is a public-source-code project designed to streamline medication lookup
 ## Features
 
 - Generic and brand-name medication search
-- Local-first medication catalog with external reference fallback
+- Separate versioned medication catalog with embedded amoxicillin pilot and external reference fallback
 - Separate adult and pediatric indication sections
 - Structured pediatric dosing pilot for amoxicillin, including acute otitis media and streptococcal pharyngitis
 - Weight-based calculator with dose, frequency, duration, concentration and maximum-dose inputs
@@ -45,7 +45,7 @@ The calculator performs arithmetic; it does not establish clinical appropriatene
 | Milestone | Status |
 | --- | --- |
 | Search, navigation and calculator | Implemented |
-| Local medication catalog | Implemented |
+| Separate versioned medication catalog | Implemented (catalog only) |
 | Structured indication-based dosing | Partial pilot |
 | Expanded adult and pediatric formulary | Planned |
 | Independent clinical review and regression testing | Pending |
