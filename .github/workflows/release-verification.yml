@@ -1,0 +1,42 @@
+name: Release verification
+on:
+  push:
+    paths:
+      - index.html
+      - README.md
+      - .github/workflows/release-verification.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source and public deployment
+        run: |
+          python3 - <<'PY'
+          import re, pathlib, urllib.request, time, hashlib
+          html = pathlib.Path('index.html').read_bytes()
+          readme = pathlib.Path('README.md').read_text()
+          version = re.search(r'v\d+\.\d+\.\d+\s*·', html.decode()).group().split()[0]
+          assert re.search(r'\*\*Current source version:\*\*\s*'+re.escape(version)+r'\b', readme), 'README version mismatch'
+          assert '?v='+version[1:] in readme, 'Versioned launch link missing'
+          print('Source and README agree:', version, flush=True)
+          for attempt in range(30):
+              try:
+                  url = 'https://vam1l.github.io/RxPulse/index.html?verify='+str(time.time_ns())
+                  req = urllib.request.Request(url, headers={'Cache-Control':'no-cache'})
+                  with urllib.request.urlopen(req, timeout=15) as response:
+                      deployed = response.read()
+                  if hashlib.sha256(deployed).digest() == hashlib.sha256(html).digest():
+                      print('Public HTML exactly matches committed source:', version)
+                      break
+                  print('Public HTML differs; waiting for deployment', flush=True)
+              except Exception as exc:
+                  print('Public check failed:', exc, flush=True)
+              time.sleep(20)
+          else:
+              raise SystemExit('Public deployment not verified; do not distribute release')
+          PY
