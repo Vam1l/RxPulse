@@ -27,7 +27,19 @@ jobs:
           print('Source and README agree:', version, flush=True)
           db = pathlib.Path('data/monographs-v1.json').read_bytes()
           parsed = json.loads(db)
-          assert parsed['schema_version'] == 1 and len(parsed['monographs']['azithromycin']['sections']) == 11
+          assert parsed['schema_version'] == 1
+          expected = {'Dosage forms & strengths','Boxed warnings','Adult indications & dosing','Pediatric indications & dosing','Renal & hepatic adjustments','Contraindications & precautions','Drug interactions','Adverse reactions','Safety & monitoring','Pregnancy & lactation','Pharmacology'}
+          assert parsed['monographs']
+          for name, m in parsed['monographs'].items():
+              assert m['status'] == 'draft_not_clinically_validated', name
+              assert set(m['sections']) == expected, name
+              assert re.fullmatch(r'[0-9a-f-]{36}', m['source']['set_id']), name
+              assert m['source']['url'] == 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=' + m['source']['set_id'], name
+              assert re.fullmatch(r'\d{8}', m['source']['revision']), name
+              for title, section in m['sections'].items():
+                  assert section['section'] and section['bullets'], (name,title)
+                  assert all(isinstance(b,str) and b.strip() for b in section['bullets']), (name,title)
+          print('Monograph schema and source metadata validated', flush=True)
           for attempt in range(30):
               try:
                   url = 'https://vam1l.github.io/RxPulse/index.html?verify='+str(time.time_ns())
