@@ -1,2 +1,59 @@
-# RxPulse-
-Open-source, mobile-first pharmaceutical reference and clinical calculator
+# RxPulse
+
+**Mobile-first drug reference and weight-based prescription calculator**
+
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.7)
+
+**Current source version:** v0.7 · Experimental pilot
+
+## Overview
+
+RxPulse is a public-source-code project designed to streamline medication lookup and prescription arithmetic for primary care, urgent care, pediatrics and telehealth. The goal is a fast, accessible reference with independently reviewable clinical sources, without requiring an account.
+
+## Features
+
+- Generic and brand-name medication search
+- Local-first medication catalog with external reference fallback
+- Separate adult and pediatric indication sections
+- Structured pediatric dosing pilot for amoxicillin, including acute otitis media and streptococcal pharyngitis
+- Weight-based calculator with dose, frequency, duration, concentration and maximum-dose inputs
+- Direct links to original clinical references and drug labeling
+- Mobile-responsive interface with system light/dark appearance
+
+## Access
+
+**[Open the web app](https://vam1l.github.io/RxPulse/)**
+
+On iPhone, open the app in Safari and use Share → Add to Home Screen for convenient access. Full offline PWA support is not yet implemented.
+
+## Clinical content and safety
+
+RxPulse is an experimental reference, not a clinically validated prescribing system. The catalog includes entries pending review. Missing content does not imply absence of risk. Verify indications, dosing, age eligibility, contraindications, interactions, organ-function adjustments and formulation against current authoritative sources before prescribing.
+
+The calculator performs arithmetic; it does not establish clinical appropriateness. Do not enter identifiable patient information. External drug searches may send medication names to public APIs.
+
+### Reference sources
+
+- [DailyMed](https://dailymed.nlm.nih.gov/)
+- [openFDA](https://open.fda.gov/apis/drug/label/)
+- [RxNorm](https://lhncbc.nlm.nih.gov/RxNav/)
+- [CDC clinical guidance](https://www.cdc.gov/)
+- [American Academy of Pediatrics](https://www.aap.org/)
+
+## Development roadmap
+
+| Milestone | Status |
+| --- | --- |
+| Search, navigation and calculator | Implemented |
+| Local medication catalog | Implemented |
+| Structured indication-based dosing | Partial pilot |
+| Expanded adult and pediatric formulary | Planned |
+| Independent clinical review and regression testing | Pending |
+| Offline PWA support and versioned releases | Planned |
+
+## Development
+
+The current application is a static HTML/CSS/JavaScript web app. Open `index.html` through a local HTTP server to develop or test. External API features require network access.
+
+Report reproducible bugs or content discrepancies through [GitHub Issues](https://github.com/Vam1l/RxPulse/issues). Include the medication, section, source and app version; never include patient identifiers.
+
