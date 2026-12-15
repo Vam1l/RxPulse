@@ -2,9 +2,9 @@
 
 **Mobile-first drug reference and weight-based prescription calculator**
 
-[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.2)
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.3)
 
-**Current source version:** v0.8.2 · Experimental pilot
+**Current source version:** v0.8.3 · Experimental pilot
 
 ## Overview
 
@@ -69,3 +69,7 @@ A weekly or manually triggered GitHub Actions workflow retrieves five single-ing
 ### v0.8.2 verification
 
 GitHub Actions run 49512506242 passed retrieval and publication; all five repository snapshots were independently read back, each with five oral label records. Browser and GitHub Pages deployment verification remain pending. Oral-only snapshots are supplementary and unreviewed; no dosing interchangeability is implied. Publication uses bounded synchronized rebase retries without force pushes.
+
+### v0.8.3 integrated reference pilot
+
+FDA excerpts now appear inside existing local reference sections, separately identified as unreviewed source material. A single oral product is selected at a time, with manufacturer and revision metadata where supplied. Curated content and amoxicillin calculator are unchanged. Adult source excerpts may include pediatric dosing; pediatric use is not an extracted dosing regimen. Original source links and retrieved verbatim sections are grouped under references. Browser testing and clinical validation remain pending.
