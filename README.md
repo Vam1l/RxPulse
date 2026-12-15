@@ -2,9 +2,9 @@
 
 **Mobile-first drug reference and weight-based prescription calculator**
 
-[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.7)
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.7.1)
 
-**Current source version:** v0.7 · Experimental pilot
+**Current source version:** v0.7.1 · Experimental pilot
 
 ## Overview
 
