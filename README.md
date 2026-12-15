@@ -2,9 +2,9 @@
 
 **Mobile-first drug reference and weight-based prescription calculator**
 
-[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.1)
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.8.2)
 
-**Current source version:** v0.8.1 · Experimental pilot
+**Current source version:** v0.8.2 · Experimental pilot
 
 ## Overview
 
@@ -62,6 +62,10 @@ Report reproducible bugs or content discrepancies through [GitHub Issues](https:
 ### v0.8.1
 External labeling is supplementary and cannot replace the local monograph. Automatic retrieval for non-amoxicillin catalog entries includes a retry control and a direct DailyMed link. The embedded amoxicillin pilot and calculator are unchanged. Live API availability and clinical validation remain unverified.
 
-### FDA snapshot pipeline (staged; verification pending)
+### FDA snapshot pipeline (v0.8.2)
 
-A weekly or manually triggered GitHub Actions workflow retrieves five single-ingredient medications (azithromycin, cephalexin, ibuprofen, acetaminophen and doxycycline). All five must pass identity and required-field checks before snapshots are committed to `data/labels/`. Failed acquisition leaves the prior committed snapshots intact. The existing v0.8.1 client already checks this directory before attempting live FDA retrieval. These are unreviewed source labels, not validated clinical monographs. Full offline support, browser regression tests and deployment verification remain pending. A successful workflow does not by itself establish that GitHub Pages has deployed the snapshots.
+A weekly or manually triggered GitHub Actions workflow retrieves five single-ingredient medications (azithromycin, cephalexin, ibuprofen, acetaminophen and doxycycline). All five must pass identity and required-field checks before snapshots are committed to `data/labels/`. Failed acquisition leaves the prior committed snapshots intact. The v0.8.2 client checks this directory before attempting live FDA retrieval. These are unreviewed source labels, not validated clinical monographs. Full offline support, browser regression tests and deployment verification remain pending. A successful workflow does not by itself establish that GitHub Pages has deployed the snapshots.
+
+### v0.8.2 verification
+
+GitHub Actions run 49512506242 passed retrieval and publication; all five repository snapshots were independently read back, each with five oral label records. Browser and GitHub Pages deployment verification remain pending. Oral-only snapshots are supplementary and unreviewed; no dosing interchangeability is implied. Publication uses bounded synchronized rebase retries without force pushes.
