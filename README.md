@@ -2,9 +2,9 @@
 
 **Mobile-first drug reference and weight-based prescription calculator**
 
-[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.9.0)
+[![Launch RxPulse](https://img.shields.io/badge/Launch-RxPulse-0d9488?style=for-the-badge)](https://vam1l.github.io/RxPulse/?v=0.9.1)
 
-**Current source version:** v0.9.0 · Structured monograph pilot
+**Current source version:** v0.9.1 · Expanded monograph pilot
 
 ## Overview
 
@@ -22,7 +22,7 @@ RxPulse is a public-source-code project designed to streamline medication lookup
 
 ## Access
 
-**[Open the v0.9.0 test app](https://vam1l.github.io/RxPulse/index.html?v=0.9.0&refresh=7)**
+**[Open the v0.9.1 test app](https://vam1l.github.io/RxPulse/index.html?v=0.9.1&refresh=7)**
 
 On iPhone, open the app in Safari and use Share → Add to Home Screen for convenient access. Full offline PWA support is not yet implemented.
 
@@ -93,3 +93,8 @@ Restore expandable verbatim FDA excerpts within sections lacking concise summari
 ### v0.9.0 structured monograph pilot
 
 `data/monographs-v1.json` separates source-linked draft clinical bullets from raw FDA snapshots. Azithromycin is the first entry; all 11 sections are populated with selected, non-exhaustive content. Draft content replaces the old mixed-age pilot display when loaded, independently of FDA retrieval. Original labels remain accessible. Pediatric maximum doses and calculator integration are pending; FDA label regimens are not necessarily preferred guideline therapy. Amoxicillin remains unchanged. Clinical and interactive validation pending.
+
+
+### v0.9.1 expanded monograph pilot
+
+Azithromycin draft dosing is organized into five adult and three pediatric indication blocks with age, dose and clinical notes. Selected abbreviations are expanded. The existing amoxicillin calculator remains unchanged. Additional indications, verified pediatric maximums, phased azithromycin calculator, clinical review and browser regression testing remain pending.
