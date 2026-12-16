@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.9.0",
+  "version": "0.9.1",
   "monographs": {
     "azithromycin": {
       "status": "draft_not_clinically_validated",
@@ -29,6 +29,38 @@
             "AECB: same 5-day regimen or 500 mg PO daily x 3 days.",
             "Acute bacterial sinusitis: label regimen 500 mg PO daily x 3 days; verify current guidelines and resistance.",
             "Selected label indications only; FDA approval does not establish preferred empiric therapy."
+          ],
+          "regimens": [
+            [
+              "Community-acquired pneumonia",
+              "Mild disease",
+              "500 mg PO on day 1, then 250 mg daily on days 2–5.",
+              "Assess comorbidities and local resistance."
+            ],
+            [
+              "Streptococcal pharyngitis",
+              "Alternative therapy",
+              "500 mg PO on day 1, then 250 mg daily on days 2–5.",
+              "Consider macrolide resistance."
+            ],
+            [
+              "Uncomplicated skin infections",
+              "Selected FDA label",
+              "500 mg PO on day 1, then 250 mg daily on days 2–5.",
+              "Confirm pathogen coverage."
+            ],
+            [
+              "Acute bacterial exacerbation of chronic bronchitis",
+              "",
+              "500 mg PO daily for 3 days, or 500 mg on day 1 then 250 mg daily on days 2–5.",
+              ""
+            ],
+            [
+              "Acute bacterial sinusitis",
+              "FDA-labeled regimen",
+              "500 mg PO daily for 3 days.",
+              "Not preferred for routine empiric treatment."
+            ]
           ]
         },
         "Pediatric indications & dosing": {
@@ -38,21 +70,41 @@
             "Mild CAP, age ≥6 mo: 10 mg/kg day 1 then 5 mg/kg daily days 2–5.",
             "GAS pharyngitis, age ≥2 yr: FDA label 12 mg/kg daily x 5 days; differs from CDC regimen. Verify guideline, maximum doses and formulation before prescribing.",
             "Selected label regimens only; maximum doses not yet abstracted. No calculator integration."
+          ],
+          "regimens": [
+            [
+              "Acute otitis media",
+              "6 months and older",
+              "10 mg/kg PO on day 1, then 5 mg/kg daily on days 2–5.",
+              "Alternative label regimens: 10 mg/kg daily for 3 days or 30 mg/kg once. Verify maximums."
+            ],
+            [
+              "Community-acquired pneumonia",
+              "6 months and older",
+              "10 mg/kg PO on day 1, then 5 mg/kg daily on days 2–5.",
+              "Consider suspected atypical pathogens; verify maximums."
+            ],
+            [
+              "Streptococcal pharyngitis",
+              "2 years and older",
+              "FDA label: 12 mg/kg PO daily for 5 days.",
+              "CDC regimen differs; verify guideline and maximums before prescribing."
+            ]
           ]
         },
         "Renal & hepatic adjustments": {
           "section": "12.3",
           "bullets": [
             "GFR <10 mL/min: exposure increased (AUC 35%); verify dosing individually.",
-            "Hepatic impairment: PK not established. Prior azithromycin-associated hepatic dysfunction is contraindicated."
+            "Hepatic impairment: pharmacokinetics not established. Prior azithromycin-associated hepatic dysfunction is contraindicated."
           ]
         },
         "Contraindications & precautions": {
           "section": "4–5",
           "bullets": [
-            "CI: azithromycin, erythromycin, macrolide/ketolide hypersensitivity.",
-            "CI: prior azithromycin-associated cholestatic jaundice/hepatic dysfunction.",
-            "Precautions: QT prolongation/TdP, serious skin/allergic reactions, hepatotoxicity, neonatal IHPS, C. difficile diarrhea, myasthenia gravis exacerbation; possible increased short-term CV mortality."
+            "Contraindicated: azithromycin, erythromycin, macrolide/ketolide hypersensitivity.",
+            "Contraindicated: prior azithromycin-associated cholestatic jaundice/hepatic dysfunction.",
+            "Precautions: QT prolongation/torsades de pointes, serious skin/allergic reactions, hepatotoxicity, neonatal hypertrophic pyloric stenosis, C. difficile diarrhea, myasthenia gravis exacerbation; possible increased short-term cardiovascular mortality."
           ]
         },
         "Drug interactions": {
@@ -74,9 +126,9 @@
         "Safety & monitoring": {
           "section": "5",
           "bullets": [
-            "Assess QT risk and concomitant drugs; consider potential CV mortality risk.",
+            "Assess QT risk and concomitant drugs; consider potential cardiovascular mortality risk.",
             "Stop for serious allergic reactions or hepatitis symptoms; evaluate significant diarrhea.",
-            "Neonates: assess vomiting or feeding irritability for IHPS."
+            "Neonates: assess vomiting or feeding irritability for hypertrophic pyloric stenosis."
           ]
         },
         "Pregnancy & lactation": {
