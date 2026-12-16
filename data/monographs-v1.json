@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "0.9.1",
+  "version": "0.9.2",
   "monographs": {
     "azithromycin": {
       "status": "draft_not_clinically_validated",
@@ -13,7 +13,8 @@
         "Dosage forms & strengths": {
           "section": "3",
           "bullets": [
-            "PO tablets: 250, 500 mg (selected product)."
+            "PO tablets: 250, 500 mg (selected product).",
+            "Oral suspension: 100 mg/5 mL or 200 mg/5 mL. See suspension label: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6cb41b00-0589-42d0-9e3e-230385768875"
           ]
         },
         "Boxed warnings": {
@@ -66,29 +67,32 @@
         "Pediatric indications & dosing": {
           "section": "2.2",
           "bullets": [
-            "AOM, age ≥6 mo: label lists 30 mg/kg once, 10 mg/kg daily x 3 days, or 10 mg/kg day 1 then 5 mg/kg daily days 2–5.",
-            "Mild CAP, age ≥6 mo: 10 mg/kg day 1 then 5 mg/kg daily days 2–5.",
-            "GAS pharyngitis, age ≥2 yr: FDA label 12 mg/kg daily x 5 days; differs from CDC regimen. Verify guideline, maximum doses and formulation before prescribing.",
-            "Selected label regimens only; maximum doses not yet abstracted. No calculator integration."
+            "See indication-specific regimens; draft, not clinically validated."
           ],
           "regimens": [
             [
               "Acute otitis media",
               "6 months and older",
-              "10 mg/kg PO on day 1, then 5 mg/kg daily on days 2–5.",
-              "Alternative label regimens: 10 mg/kg daily for 3 days or 30 mg/kg once. Verify maximums."
+              "10 mg/kg PO day 1 (max 500 mg), then 5 mg/kg daily days 2–5 (max 250 mg/day).",
+              "Alternative label regimens: 10 mg/kg daily for 3 days (max 500 mg/day), or 30 mg/kg once (max 1,500 mg)."
             ],
             [
               "Community-acquired pneumonia",
               "6 months and older",
-              "10 mg/kg PO on day 1, then 5 mg/kg daily on days 2–5.",
-              "Consider suspected atypical pathogens; verify maximums."
+              "10 mg/kg PO day 1 (max 500 mg), then 5 mg/kg daily days 2–5 (max 250 mg/day).",
+              "Consider atypical pathogens."
+            ],
+            [
+              "Acute bacterial sinusitis",
+              "6 months and older",
+              "10 mg/kg PO daily for 3 days (max 500 mg/day).",
+              "FDA-labeled regimen; not preferred empiric therapy."
             ],
             [
               "Streptococcal pharyngitis",
-              "2 years and older",
-              "FDA label: 12 mg/kg PO daily for 5 days.",
-              "CDC regimen differs; verify guideline and maximums before prescribing."
+              "2 years and older; alternative for penicillin allergy",
+              "12 mg/kg PO day 1 (max 500 mg), then 6 mg/kg daily days 2–5 (max 250 mg/day).",
+              "CDC regimen; differs from FDA label. https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
             ]
           ]
         },
@@ -104,7 +108,12 @@
           "bullets": [
             "Contraindicated: azithromycin, erythromycin, macrolide/ketolide hypersensitivity.",
             "Contraindicated: prior azithromycin-associated cholestatic jaundice/hepatic dysfunction.",
-            "Precautions: QT prolongation/torsades de pointes, serious skin/allergic reactions, hepatotoxicity, neonatal hypertrophic pyloric stenosis, C. difficile diarrhea, myasthenia gravis exacerbation; possible increased short-term cardiovascular mortality."
+            "Precaution: QT prolongation and torsades de pointes; possible increased short-term cardiovascular mortality.",
+            "Precaution: severe allergic or skin reactions.",
+            "Precaution: hepatotoxicity.",
+            "Precaution: neonatal hypertrophic pyloric stenosis.",
+            "Precaution: C. difficile-associated diarrhea.",
+            "Precaution: myasthenia gravis exacerbation."
           ]
         },
         "Drug interactions": {
